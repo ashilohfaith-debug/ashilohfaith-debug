@@ -135,3 +135,10 @@ You can view my website [here](https://ashilohfaith-debug.github.io/portfolio/).
 ---
 
 <br/>
+
+Living in the era of AI. 
+<img width="30" height="30" alt="claude_furious_typing" src="https://github.com/user-attachments/assets/c3b1a9de-b925-43e4-8b9e-22fe638f6e27" />
+<img width="30" height="30" alt="petclaude" src="https://github.com/user-attachments/assets/0bda847e-feb0-4c9b-af3b-6c831dfe53c6" />
+
+
+<br/>
